@@ -1,0 +1,19 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Packaged extension zips (build artifacts - regenerate with build scripts / zip commands, don't commit binaries)
+*.zip
+
+# Python cache from build_icons.py / build_rules.py
+__pycache__/
+*.pyc
+
+# Local env / secrets - never commit these
+.env
+*.pem
+*.key
