@@ -47,22 +47,6 @@ a Firefox limitation for unsigned local installs, not a bug.)*
 
 ---
 
-## 🧠 How it works
-
-S_Guard ships two builds because Chrome/Edge and Firefox each expect a
-different blocking approach:
-
-| | Chrome / Edge | Firefox |
-|---|---|---|
-| Manifest version | V3 | V2 |
-| Blocking API | `declarativeNetRequest` | `webRequest` |
-| Why | Required by Chrome/Edge; rules are matched by the browser itself, not by extension code | Firefox's `declarativeNetRequest` support is still incomplete; `webRequest` is the mature, well-supported option |
-
-Both builds read from the same underlying list — [`domains.txt`](domains.txt)
-— so they never drift out of sync. Run `python3 build_rules.py` after
-editing that file to regenerate both builds' rules in one go.
-
----
 
 ## 🔐 Privacy & security
 
